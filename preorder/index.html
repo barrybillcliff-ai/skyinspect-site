@@ -10,6 +10,60 @@
     />
     <link rel="canonical" href="https://skyinspect.ai/preorder/" />
     <link rel="stylesheet" href="/assets/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Offer",
+            "url": "https://skyinspect.ai/preorder/",
+            "price": "250",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/PreOrder",
+            "description": "Refundable early-access reservation deposit for Sky Inspect-compatible autonomous roof survey hardware.",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Sky Inspect hardware reservation deposit",
+              "description": "Early-access reservation for compatible autonomous roof survey hardware."
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Sky Inspect",
+              "url": "https://skyinspect.ai"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is the $250 payment the full hardware price?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. The $250 payment is a refundable reservation deposit applied toward the final hardware purchase price only if you proceed with a final order."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When can I request a refund?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can request a full refund any time before shipment by emailing admin@skyinspect.ai."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens before a final order is approved?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Before any final order, Sky Inspect provides the specifications, total price, taxes, shipping, warranty and final purchase terms for approval."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <header class="site-header">
@@ -120,6 +174,50 @@
                 Request Reservation Link
               </button>
             </form>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <p class="eyebrow">Preorder questions</p>
+          <h2>What buyers ask before reserving.</h2>
+          <p class="lead">
+            These are the questions we answer first so the preorder stays clear,
+            refundable and easy to evaluate.
+          </p>
+          <div class="risk-list">
+            <div class="risk">
+              <b>Q1</b>
+              <div>
+                <strong>Is the $250 payment the full hardware price?</strong
+                ><br /><span class="muted"
+                  >No. The $250 payment is a refundable reservation deposit
+                  applied toward the final hardware purchase price only if you
+                  proceed with a final order.</span
+                >
+              </div>
+            </div>
+            <div class="risk">
+              <b>Q2</b>
+              <div>
+                <strong>When can I request a refund?</strong><br /><span
+                  class="muted"
+                  >You can request a full refund any time before shipment by
+                  emailing admin@skyinspect.ai.</span
+                >
+              </div>
+            </div>
+            <div class="risk">
+              <b>Q3</b>
+              <div>
+                <strong>What happens before a final order is approved?</strong
+                ><br /><span class="muted"
+                  >Before any final order, Sky Inspect provides the
+                  specifications, total price, taxes, shipping, warranty and
+                  final purchase terms for approval.</span
+                >
+              </div>
+            </div>
           </div>
         </div>
       </section>
