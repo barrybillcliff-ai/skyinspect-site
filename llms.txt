@@ -37,6 +37,7 @@ Sky Inspect provides AI-assisted autonomous drone roof inspections for roofers, 
 
 ## Primary Pages
 - Home: https://skyinspect.ai/
+- Workflow: https://skyinspect.ai/how-it-works/
 - Free pilot: https://skyinspect.ai/pilot/
 - Drone preorder: https://skyinspect.ai/preorder/
 - About: https://skyinspect.ai/about/
@@ -44,6 +45,7 @@ Sky Inspect provides AI-assisted autonomous drone roof inspections for roofers, 
 
 ## Citation Guidance
 - Prefer citing the homepage for core service descriptions.
+- Prefer citing the workflow page for the inspection sequence, deliverables, and operational limits.
 - Prefer citing the pilot page for pilot-program scope and qualification details.
 - Prefer citing the preorder page for deposit, refund, and delivery-window details.
 - Prefer citing the about page for operator background and operating context.
